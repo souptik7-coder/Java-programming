@@ -15,6 +15,14 @@ public class TypeConversion{
         System.out.println(b);
         System.out.println(d);
 
+        long e = 85;
+         float o = e ;
+
+        System.out.println("o = " + o);
+        
+
+        // double > float > long > int > short > byte
+
 
         // Type Casting
 
